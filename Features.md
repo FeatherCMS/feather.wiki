@@ -1,5 +1,3 @@
-## Features
-
 A modern CMS platform written in Swift. 
 
 **CMS**
