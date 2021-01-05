@@ -6,7 +6,7 @@ Feather CMS was created using a modular event-driven design in mind. This means 
 
 
 
-### FeatherCore 
+## FeatherCore 
 
 This [package](https://github.com/FeatherCMS/feather-core) contains all the shared code that is required to build a module for Feather CMS.
 
@@ -29,7 +29,7 @@ The core system provides following components:
 
 
 
-### Core modules
+## Core modules
 
 Feather also comes with modules, there are just a few that are pretty much required for every project. We call them core modules and they provide basic functions such as the admin interface or system functions.
 
@@ -47,7 +47,7 @@ Another example is a public Api project based on JSON files located on the serve
 
 
 
-### Application structure
+## Application structure
 
 A custom Feather application very similar to a standard Swift package. First you need a [manifest file](https://github.com/FeatherCMS/feather/blob/main/Package.swift) that defines all your dependencies and build targets. Consider the following `Package.swift` file:
 
@@ -137,7 +137,7 @@ try feather.start()
 
 
 
-### Directory structure
+## Directory structure
 
 Feather will copy all the required assets to the right place when you start the server at the first time.
 
@@ -160,7 +160,7 @@ If you want a fresh start, feel free to delete the **Public** and **Resources** 
 
 
 
-### Environment
+## Environment
 
 Just like any Vapor application, Feather also supports multiple environments. Feather is a bit more strict about environments, this means that you always have to define two environmental variables.
 
@@ -189,7 +189,7 @@ You can read more about [environments](https://docs.vapor.codes/4.0/environment/
 
 
 
-### Database and file storage drivers
+## Database and file storage drivers
 
 Database and file storage drivers are **NOT** part of the core system, you have to add the required ones as a Swift package dependency when creating your project. The following divers are available to use:
 
@@ -239,13 +239,13 @@ try feather.configure(database: .sqlite(.file("db.sqlite")),
 
 
 
-### Hook system
+## Hook system
 
 The hook system is a generic event processing system written in Swift for Feather CMS. This event-driven architecture pattern allows us to communicate with modules without forming actual dependencies. 
 
 Instead of utilizing dependencies, protocols and types the [hook system](https://theswiftdev.com/event-driven-generic-hooks-for-swift/) allows us to create events and hook into those "extension points" later on. 
 
-#### Registering hooks
+### Registering hooks
 
 Every module can register hook function handlers by using the boot method. 
 
@@ -271,7 +271,7 @@ In this case the system module will call the "model-install" hook when it's read
 
 Hooks are generic functions, the return type of the hook is specified during the invokation.
 
-#### Invoking hooks
+### Invoking hooks
 
 You can create your own hook event by invoking one or multiple registered hook functions.
 
@@ -304,7 +304,7 @@ Many hooks are available to use in Feather CMS and as you can see you can create
 
 
 
-### Dynamic routing
+## Dynamic routing
 
 Vapor 4 has a [static route system](https://docs.vapor.codes/4.0/routing/) by default. This approach is great for many use cases, but Feather CMS enables us to register dynamic routes based on varius conditions using hook functions.
 
@@ -369,7 +369,7 @@ The static route system is only good for the task when we work with a fixed set 
 
 
 
-### Frontend metadata interface
+## Frontend metadata interface
 
 When you render a HTML page you might want to provide some **additional info** alongside the contents of the body tags. Modern websites use stylesheets (**CSS**) and **JavaScript** snippets to provide rich functionality to the end user. **Search Engine Bots** might **index** your pages, they can also use sitemaps to get a basic understanding of your site structure. Many people prefer **RSS** readers to get updated from multiple sources at once, so you might want to include your content in a **dynamically generated feed**. Modern **social media** websites can also generate a **preview** of your content based on a title, short description, image and maybe some other details. 
 
@@ -377,7 +377,7 @@ This is where the frontend metadata interface can help us. The frontend metadata
 
 
 
-#### Metadata 
+### Metadata 
 
 For example if you want to build a news module, you can use the frontend module and provide dynamic news items with SEO friendly URLs, without the need of reimplementing the entire `Metadata` structure. This way you can focus on your own model structure instead of thinking too much about the web. The metadata interface will provide all the necessary properties to safely render frontend pages.
 
@@ -437,7 +437,7 @@ This database middleware will ensure that the associated metadata is created, up
 
 
 
-#### Metadata delegate
+### Metadata delegate
 
 Almost everything can be replaced in Feather CMS you can even create your own `MetadataDelegate` object that can handle the entire metadata management process. By default the frontend module provides one implementation that fetches, saves, updates and removes metadata objects under the hood.
 
