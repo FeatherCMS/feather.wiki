@@ -56,7 +56,11 @@ From the list of users, pick the root account and click on the edit button (penc
 
 [[images/light/admin-user-list.png]]
 
-In the edit user screen alter the email address of your user, and provide a new password using the password field.
+In the edit user screen alter the email address of your user, and provide a new password.
+You have to use a valid email address, otherwise you'll see an error message.
+You should always pick a strong password or even better, use a password manager application.
+
+💡 If you leave the password field empty, your password won't be changed.
 
 [[images/light/admin-user-edit.png]]
 
@@ -68,13 +72,52 @@ The next time you log in you have to use the new credentials.
 
 If you are on the frontend of your site you can use the "Logout" button in the footer menu (bottom of the screen).
 
-[[images/light/welcome.png]]
+[[images/light/home.png]]
 
 When you are using the CMS, you can click the "Sign out" button on the top right corner to simply log out.
 
 [[images/light/admin-dashboard.png]]
 
 ## How to customize Feather CMS?
+
+On the admin dashboard click the "Site settings" button inside the frontend box.
+
+[[images/light/admin-dashboard.png]]
+
+Under the site settings, you will see multiple options to change the look and feel of your site.
+
+### Site logo
+
+You can change the logo of your site by uploading a new image.
+
+The logo should be in the following format:
+- file type: PNG (with alpha channel)
+- recommended image size: 768px x 256px
+- recommended vertical (top bottom) safe area: 16px  
+- recommended horizontal (left, right) safe area: 32px  
+
+Sample site logo image:
+
+[[images/light/feather-logo.png]]
+
+💡 Feel free to download the sample image and replace your own logo with the original. 
+
+When you are ready with your image give it a proper name ([my-brand]-logo.png) and save it as a PNG image.
+
+Click the "Choose File" button under the site settings and select your image file.
+
+Press the "Save" button on the bottom of the screen (scroll down) or you can use the top right floppy icon.
+
+[[images/light/admin-site-logo.png]]
+
+🤔 Don't worry if you keep seeing the Feather CMS logo in the admin, the site logo is only used on the frontend.
+
+💾 In Feather CMS you can always press the CMD+S shortcut to save the current form (under macOS).
+
+[[images/light/site-logo.png]]
+
+❌ If you want to remove the uploaded logo just click the "Remove" checkbox and save the form again.
+
 
 ## How to create a new page in Feather CMS?
 
