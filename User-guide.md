@@ -221,10 +221,123 @@ As you can see it's very easy to create your own style with Feather CMS.
 
 ## How to create a new page in Feather CMS?
 
-## How to publish a content in Feather CMS?
+A page is literally a subpage on your website (e.g home, about, any other custom page).
+
+On the admin dashboard, select the Pages menu item in the Frontend box.
+
+[[images/light/admin-dashboard.png]]
+
+On the top left corner press the add button (plus icon) to create a new page.
+
+[[images/light/admin-page-list.png]]
+
+💡 You can also edit an existing page by clicking the edit (pencil icon) button on a list item.
+
+[[images/light/admin-page-create.png]]
+
+Fill the title and the content fields of the create form and save it to create the page.
+
+🤔 Pages are content types, they always have an associated metadata object reference. 
+
+[[images/light/admin-page-edit.png]]
+
+After you save the page some new icons will be visible on the toolbar.
+
+👁 The view button (eye icon) only shows you the page details in a separate admin view. 
+
+🪶 The Feather icon always takes you to the associated metadata object or back to the original content. 
 
 ## What's a metadata in Feather CMS? 
 
+A metadata object contains additional **information** about a content type.
+
+[[images/light/admin-page-meta-info.png]]
+
+A page is a content type, when you create one a metadata reference will be created for you automatically.
+
+### Generic meta information
+
+This metadata object is based on your original page object, but you can update it anytime you want.
+
+[[images/light/admin-page-meta-image.png]]
+
+It is possible to set a custom preview image, title, excerpt (short description) and publish date for the metadata.
+
+[[images/light/admin-page-meta-tags.png]]
+
+This information will be used when you share your content on a social media platform (metatags).
+
+### SEO related fields
+
+The SEO box allows you to set Search Engine Optimization related properties of the referenced content.
+
+[[images/light/admin-page-meta-seo.png]]
+
+**Slug**
+The slug is the user-friendly part of the URL, which identifies a content (in this case page)  on a website. 
+The slug will be automatically generated for you, based on the page title, when you create your page. 
+If you change your page title you have to take care of the slug update, since you might want to add a redirection rule as well.
+
+**Status**
+The status of a content manages its visibility and index property. The following status values are available:
+- draft: only available directly through the slug, but SEO robots can see, but won't index it 
+- published: public page, fully available everywhere (frontend, sitemap, etc.), robots can see and index it
+- archived: page is not available anywhere, robots can't even see nor index it
+
+⚠️ A published content is only available if the publish date is a past date. 
+💡 You can schedule the availability of your contents by setting a future publication date.
+
+**Include in RSS?**
+If this property is true, the content will be included in the RSS feed. 
+
+**Canonical URL**
+If the page is a duplicate or republished from other site you can mark the [canonical](https://moz.com/learn/seo/canonicalization) source through this field.
+
+[[images/light/admin-page-meta-content.png]]
+
+### Content filters
+You can apply one or more content filters in this section to transform your content.
+Global content filters won't be selected by default, you can explicitly override them if you select a filter here.
+You can also disable all filters by selecting the "Disable all filters" option (this disables both global & local filters).
+
+### Design
+
+In this section you can provide additional CSS and JavaScript snippets that are going to be part of your page.
+Global (site) related CSS and JS snippets can work with local code pieces. 
+In other words global code injection snippets will be kept and included before the content specific code snippets. 
+
+## How to publish a page?
+
+Edit the associated metadata, update the status to published and make sure that the publish date is a past date.
+
+[[images/light/admin-page-publish.png]]
+
+Save the metadata and click the preview (share icon) button on the top right corner.
+
+[[images/light/page-preview.png]]
+
+You can use HTML format or markdown (if you enable the markdown content filter) to build your pages.
+
+💡 If you need additional resources for a given content, you can use the file module to upload assets.
+
+
+### How to delete a page?
+
+You can delete a page by using the delete button (trash icon) if you have permission to perform the operation.
+
+The delete button can be accessed from:
+
+- the list of pages (trash icon)
+- the edit from (top right corner)
+- the page viewer interface (top right corner)
+
+If you click the icon you'll have to confirm the deletion first.
+
+[[images/light/page-preview.png]]
+
+After you press the Delete button the page will be completely removed including the associated metadata reference.
+
+🤔 You won't be able to delete metadata objects using the admin interface, you always have to remove the referenced content.
 
 
 ## How to create a menu item in Feather CMS?
