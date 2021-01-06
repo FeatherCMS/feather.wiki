@@ -347,10 +347,4 @@ After you press the Delete button the page will be completely removed including 
 
 ## How to use filters in Feather CMS?
 
-## What are system variables?
-
----
-
-# Frequently Asked Questions
-
-## The .env file is missing, what's going on?
+## How to use system variables?
