@@ -333,7 +333,7 @@ The delete button can be accessed from:
 
 If you click the icon you'll have to confirm the deletion first.
 
-[[images/light/page-preview.png]]
+[[images/light/admin-page-delete.png]]
 
 After you press the Delete button the page will be completely removed including the associated metadata reference.
 
