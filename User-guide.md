@@ -112,22 +112,123 @@ Press the "Save" button on the bottom of the screen (scroll down) or you can use
 
 🤔 Don't worry if you keep seeing the Feather CMS logo in the admin, the site logo is only used on the frontend.
 
+[[images/light/site-logo.png]]
+
 💾 In Feather CMS you can always press the CMD+S shortcut to save the current form (under macOS).
 
-[[images/light/site-logo.png]]
+[[images/light/admin-site-logo-remove.png]]
 
 ❌ If you want to remove the uploaded logo just click the "Remove" checkbox and save the form again.
 
 
-## How to create a new page in Feather CMS?
+### Site title & excerpt
 
-## How to create a menu item in Feather CMS?
+Next to the site logo section under the general box you can set the title and the excerpt of the site.
+
+The title will appear after each and every page (e.g. Home page - My site title), also used for meta title (SEO).
+
+The excerpt is used as a default value for pages without meta description (SEO). 
+
+## Global content filters
+
+Content filters can be used to transform the content of a page. 
+
+Frontend pages can take advantage of those filters, you can enable or disable them under the referenced metadata form.
+
+You can setup global content filters by under the site settings, they will be applied to every content by default.
+
+[[images/light/admin-site-content-filters.png]]
+
+💡 You can still override global content filters on a local basis by updating them using the metadata edit form. 
+
+⚠️ If you turn on a global content filter it won't be selected under the content metadata section.
+
+## Localization
+
+You can set the locale format and the time zone for your site under the site settings.
+
+[[images/light/admin-localization.png]]
+
+The **locale** format is used to format dates, and the current locale will be used as the lang attribute of the frontend HTML.
+
+The **timezone** is used to calculate the publish date for various content types and also used to display date values.
+
+## Design
+
+You can alter some basic design variables under the site settings.
+
+[[images/light/admin-design.png]]
+
+The primary link color is a CSS color value, feel free to enter any hex value (with a # prefix) or any valid color name.
+
+The secondary link color is a CSS color value, feel free to enter any hex value (with a # prefix) or any valid color name.
+
+The font family can be a list of valid CSS font family names that you want to use for the entire site.
+
+The base font size is a CSS font size value that will be the base font size for the entire site.
+
+## Code injection
+
+If you want to inject CSS code on a global level, you can use the CSS field under the site settings.
+
+[[images/light/admin-css-injection.png]]
+
+You can use all kind of media queries, selectors, basically anything that's a valid CSS code.
+
+It is possible to add global JavaScript code through the JavaScript field under the site settings.
+
+[[images/light/admin-js-injection.png]]
+
+If you go to the front page and turn on the web inspector you can verify that the injected code is working.
+
+[[images/light/code-injection.png]]
+
+That's a quick and easy way to insert short CSS and JS snippets.
+
+🔨 If you want to create your own theme, you should read the related developer documentation in the [wiki](https://github.com/FeatherCMS/feather/wiki/).
+
+### Footer
+
+You can alter the footer section under the site settings.
+
+[[images/light/admin-footer.png]]
+
+The footer is divided into four main areas:
+
+- top
+- copyright
+- bottom
+- menu
+
+You can use a valid HTML code to setup your top and bottom areas using the right input fields.
+
+The copyright text is constructed from the following parts: 
+- copyright value
+- &copy; symbol
+- copyright prefix value
+- current year
+
+You can use the copyright value to change the first part of the text. 
+
+Use the prefix input field to provide a "year from" value (e.g. "2015 - ")
+
+[[images/light/site-settings.png]]
+
+As you can see it's very easy to create your own style with Feather CMS.
+
+[[images/light/welcome.png]]
+
+
+## How to create a new page in Feather CMS?
 
 ## How to publish a content in Feather CMS?
 
 ## What's a metadata in Feather CMS? 
 
-## How to inject CSS & JS to a page in Feather CMS?
+
+
+## How to create a menu item in Feather CMS?
+
 
 ## How to setup a redirect in Feather CMS?
 
