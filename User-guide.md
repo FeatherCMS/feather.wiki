@@ -48,6 +48,32 @@ After a successful login attempt should be redirected to the home page and see t
 
 ## How to change your user credentials?
 
+After you've logged in, click the admin menu in the footer. On the admin dashboard click the "Users" menu item inside the User box.
+
+[[images/light/admin-dashboard.png]]
+
+From the list of users, pick the root account and click on the edit button (pencil icon).
+
+[[images/light/admin-user-list.png]]
+
+In the edit user screen alter the email address of your user, and provide a new password using the password field.
+
+[[images/light/admin-user-edit.png]]
+
+Press the "Save" button to confirm the changes. 
+
+The next time you log in you have to use the new credentials. 
+
+## How to log out from Feather CMS?
+
+If you are on the frontend of your site you can use the "Logout" button in the footer menu (bottom of the screen).
+
+[[images/light/welcome.png]]
+
+When you are using the CMS, you can click the "Sign out" button on the top right corner to simply log out.
+
+[[images/light/admin-dashboard.png]]
+
 ## How to customize Feather CMS?
 
 ## How to create a new page in Feather CMS?
