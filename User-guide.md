@@ -14,7 +14,7 @@ After the setup is completed you can click the let's get started button to visit
 
 ## The welcome screen
 
-The welcome screen has a few main areas:
+The welcome screen contains a few key areas:
 
  - Site logo (top left)
  - Main menu (top right)
@@ -25,7 +25,7 @@ The welcome screen has a few main areas:
 
 [[images/light/welcome.png]]
 
-To start customizing your site you have to log in first. You can click the start customizing button quickly enter the admin interface after a successful login.
+You can click the start customizing button quickly enter the admin interface. You must be logged in in order to access the CMS.
 
 
 ## How to log in to Feather CMS?
@@ -38,8 +38,8 @@ After a clean install you can use the default root credentials to log in to your
 
 By default the root user account has the following credentials:
 
-Email: root@feathercms.com
-Password: FeatherCMS
+- Email: `root@feathercms.com`
+- Password: `FeatherCMS`
 
 You have to enter your user credentials using the form fields and press the sign in button after you've filled the email and password fields.
 
