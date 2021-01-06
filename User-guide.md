@@ -4,7 +4,10 @@ The first time you run Feather and visit your site you should see the welcome sc
 
 During this phase you can't use your site, if you try to alter the URL in your browser Feather will redirect you back to the install page.
 
-[[images/light/system-install-start.png]]
+<picture>
+    <source srcset="/FeatherCMS/feather/wiki/images/dark/system-install-start.png" media="(prefers-color-scheme: dark)">
+    <img src="/FeatherCMS/feather/wiki/images/light/system-install-start.png">
+</picture>
 
 Press the start installation button and wait until the system can perform the necessary steps to get your site ready.
 
