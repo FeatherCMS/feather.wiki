@@ -273,12 +273,12 @@ The SEO box allows you to set Search Engine Optimization related properties of t
 
 [[images/light/admin-page-meta-seo.png]]
 
-**Slug**
+#### Slug
 The slug is the user-friendly part of the URL, which identifies a content (in this case page)  on a website. 
 The slug will be automatically generated for you, based on the page title, when you create your page. 
 If you change your page title you have to take care of the slug update, since you might want to add a redirection rule as well.
 
-**Status**
+#### Status
 The status of a content manages its visibility and index property. The following status values are available:
 - draft: only available directly through the slug, but SEO robots can see, but won't index it 
 - published: public page, fully available everywhere (frontend, sitemap, etc.), robots can see and index it
@@ -287,10 +287,10 @@ The status of a content manages its visibility and index property. The following
 ⚠️ A published content is only available if the publish date is a past date. 
 💡 You can schedule the availability of your contents by setting a future publication date.
 
-**Include in RSS?**
+#### Include in RSS?
 If this property is true, the content will be included in the RSS feed. 
 
-**Canonical URL**
+#### Canonical URL
 If the page is a duplicate or republished from other site you can mark the [canonical](https://moz.com/learn/seo/canonicalization) source through this field.
 
 [[images/light/admin-page-meta-content.png]]
