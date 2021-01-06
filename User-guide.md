@@ -293,12 +293,12 @@ If this property is true, the content will be included in the RSS feed.
 #### Canonical URL
 If the page is a duplicate or republished from other site you can mark the [canonical](https://moz.com/learn/seo/canonicalization) source through this field.
 
-[[images/light/admin-page-meta-content.png]]
-
 ### Content filters
 You can apply one or more content filters in this section to transform your content.
 Global content filters won't be selected by default, you can explicitly override them if you select a filter here.
 You can also disable all filters by selecting the "Disable all filters" option (this disables both global & local filters).
+
+[[images/light/admin-page-meta-content.png]]
 
 ### Design
 
