@@ -98,7 +98,7 @@ The logo should be in the following format:
 
 Sample site logo image:
 
-[[images/light/feather-logo.png]]
+[[images/feather-logo.png]]
 
 💡 Feel free to download the sample image and replace your own logo with the original. 
 
