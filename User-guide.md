@@ -263,7 +263,7 @@ This metadata object is based on your original page object, but you can update i
 
 It is possible to set a custom preview image, title, excerpt (short description) and publish date for the metadata.
 
-[[images/light/admin-page-meta-tags.png]]
+[[images/light/admin-page-metatags.png]]
 
 This information will be used when you share your content on a social media platform (metatags).
 
