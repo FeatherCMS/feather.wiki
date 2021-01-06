@@ -1,5 +1,3 @@
-# Getting started
-
 ## How to install Feather CMS?
 
 The first time you run Feather and visit your site you should see the welcome screen of the system installer.
@@ -14,7 +12,28 @@ Press the start installation button and wait until the system can perform the ne
 
 After the setup is completed you can click the let's get started button to visit your new Feather CMS powered site. 
 
+## The welcome screen
+
+The welcome screen has a few main areas:
+
+ - Site logo (top left)
+ - Main menu (top right)
+ - Body (center, welcome content)
+ - Footer top section (bottom area, Feather logo)
+ - Footer copy (bottom area, powered by & copy text)
+ - Footer menu (bottom)
+
+[[images/light/system-install-finish.png]]
+
+
+
+
+
 ## How to log in to Feather CMS?
+
+After a clean install you can use the default root credentials to log in to your new site. 
+
+## How to change your user credentials?
 
 ## How to customize Feather CMS?
 
