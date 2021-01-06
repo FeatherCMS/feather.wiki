@@ -212,7 +212,7 @@ You can use the copyright value to change the first part of the text.
 
 Use the prefix input field to provide a "year from" value (e.g. "2015 - ")
 
-[[images/light/site-settings.png]]
+[[images/light/custom-site-settings.png]]
 
 As you can see it's very easy to create your own style with Feather CMS.
 
