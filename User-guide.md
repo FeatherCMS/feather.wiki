@@ -512,7 +512,7 @@ You can preview files by clicking the preview button (eye icon) on the top right
 
 [[images/light/file-preview.png]]
 
-Feel free to use the full URL of the uploaded image as an asset when creating a page or any other content.
+Feel free to use the full URL of the uploaded file as an asset when creating a page or any other content.
 
 You can delete a file or a folder (recursively) by clicking the trash icon and confirming your intent.
 
