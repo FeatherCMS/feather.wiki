@@ -463,9 +463,8 @@ For example if you don't like the monkey face, you can replace that by editing t
 
 The name is a custom human friendly name for the variable, it is required, but you can alter it.
 
-Feel free to replace the 🙉 in value field with anything you want. 
+Feel free to replace the 🙉 in the value field with anything you want. 
 
+[[images/light/custom-page-not-found.png]]
 
-
-
-## How to use filters in Feather CMS?
+The full documentation about the system variables is available per module in the dev docs.
