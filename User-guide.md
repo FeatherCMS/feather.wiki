@@ -437,4 +437,35 @@ You can remove an existing redirect by clicking the delete button and confirming
 
 ## How to use system variables?
 
+System variables can be used to dynamically change various properties and features of your site.
+
+Every module is allowed use the system variable API, you can read more about that in the developer docs.
+
+[[images/light/admin-dashboard.png]]
+
+To set a variable, you should click the Variables menu item in the System box on the admin dashboard.
+
+[[images/light/admin-variables-list.png]]
+
+You can search for a variable by name or value by using the search input field. Search for "not found".
+
+[[images/light/admin-variables-list-not-found.png]]
+
+The page not found variables are responsible for the text used on the not found (404) page.
+
+[[images/light/page-not-found.png]]
+
+For example if you don't like the monkey face, you can replace that by editing the icon variable.
+
+[[images/light/admin-variables-edit.png]]
+
+⚠️ The key is used to uniquely identify the system variable, you should NOT change that.
+
+The name is a custom human friendly name for the variable, it is required, but you can alter it.
+
+Feel free to replace the 🙉 in value field with anything you want. 
+
+
+
+
 ## How to use filters in Feather CMS?
