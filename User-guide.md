@@ -342,6 +342,58 @@ After you press the Delete button the page will be completely removed including 
 
 ## How to create a menu item in Feather CMS?
 
+[[images/light/admin-dashboard.png]]
+
+On the admin dashboard, select the "Menus" option inside the Frontend box.
+
+[[images/light/admin-menu-list.png]]
+
+Feather supports multiple menus, by the system installer will create two menus by default:
+
+- Main menu (used on the top right area on the frontend)
+- Footer menu (osed on the very bottom area on the frontend)
+
+🔨 You can add new menus and use them in your template, you can read more about this in the template docs.
+
+Every menu can have multiple menu items you can show the list of items by clicking the items (link icon) button.
+
+[[images/light/admin-menu-item-list.png]]
+
+You can create a new item, edit or remove existing ones by using the corresponding buttons on the admin interface.
+
+Let's create a new menu item for an imaginary (or not) page that is already published and it uses the 'example' slug.
+
+Click the add (plus icon) on the top left corner.
+
+[[images/light/admin-menu-item-create.png]]
+
+The icon is an optional field, you can use any icon name from the [feather](https://feathericons.com) icon set.
+
+The label is a required field, this is going to be the display name of the link, type in 'Example'.
+
+The URL can be a full url including the scheme and domain, or a relative url starting with a trailing slash.
+
+Fill the URL field with the /example/ value. This is an internal link that points to our example page.
+
+The priority marks the order of the menu items, higher priority items will be ordered before others.
+
+If the open in new window filed is true, links will open in a new browser tab or window.
+
+The permission field is an optional field, you can associate a user permission for your link. 
+If the user has no permission to view the link, it'll be hidden. 
+(e.g. authenticated - only authenticated users will see the link)
+You can learn more about roles, permission and access control in the related docs.
+
+Save the form to create your menu item.
+
+[[images/light/admin-menu-item-edit.png]]
+
+You should be able to see your newly created menu item by visiting the front page.
+
+[[images/light/menu-item.png]]
+
+You can remove an existing menu item by clicking the delete button and confirming your intent.
+
 
 ## How to setup a redirect in Feather CMS?
 
