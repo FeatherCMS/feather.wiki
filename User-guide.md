@@ -468,3 +468,54 @@ Feel free to replace the 🙉 in the value field with anything you want.
 [[images/light/custom-page-not-found.png]]
 
 The full documentation about the system variables is available per module in the dev docs.
+
+## How to use upload files?
+
+If you enabled the file module and you have the right permission, you should see the File box on the admin dashboard.
+
+[[images/light/admin-dashboard-bottom.png]]
+
+Click on the Browser button to enter the file browser.
+
+[[images/light/admin-file-browser.png]]
+
+💡 Depending on your file storage driver and configuration, uploaded files will be stored:
+
+- under the Public / assets folder (default configuration) when using the local driver
+- inside an Amazon S3 bucket (you have to manually configure the credentials & bucket name)
+
+You can group files by directories, you can create a new directory or upload files into the current working directory.
+
+🔨 Every module should use a [module-name] directory inside the assets folder when uploading files.
+
+⚠️ The tmp folder is a special directory, the system will use that to store temporary files, don't upload anything there.
+
+To create a new directory press the corresponding button (folder icon with a plus sign) on the top right corner.
+
+[[images/light/admin-file-new-directory.png]]
+
+You can select the newly created directory in the file browser by clicking the name.
+
+[[images/light/admin-file-directory-list.png]]
+
+You can upload one ore many new files by clicking the upload button (up arrow icon) on the top right corner.
+
+[[images/light/admin-file-upload.png]]
+
+After you select the files press the "Upload files" button to start the upload process.
+
+[[images/light/admin-file-upload-result.png]]
+
+Uploaded files should be saved under the currently selected directory.
+
+You can preview files by clicking the preview button (eye icon) on the top right side of a list element.
+
+[[images/light/file-preview.png]]
+
+Feel free to use the full URL of the uploaded image as an asset when creating a page or any other content.
+
+You can delete a file or a folder (recursively) by clicking the trash icon and confirming your intent.
+
+
+
+
