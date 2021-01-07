@@ -397,6 +397,44 @@ You can remove an existing menu item by clicking the delete button and confirmin
 
 ## How to setup a redirect in Feather CMS?
 
-## How to use filters in Feather CMS?
+First of all make sure that the redirect module was installed and you have the right permission to use it.
+
+[[images/light/admin-dashboard-redirects.png]]
+
+On the admin dashboard you should see a Redirect box, with the Redirects button, click it to show the list of redirects.
+
+[[images/light/admin-redirects-list.png]]
+
+You can create a new redirect by clicking the add button (plus icon) on the top left corner.
+
+[[images/light/admin-redirects-create.png]]
+
+The source is a relative URL that you want to redirect from. (e.g. /sample/)
+
+⚠️ Please note that the source is not a slug, so you have to always include the slashes.
+
+The destination can be any valid URL that you want to redirect to. (e.g. /example/)
+
+The status code is the HTTP status code used for the redirection. 
+
+- 301: [Moved Permanently](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/301)
+- 303: [See Other](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307)
+- 307: [Temporary Redirect](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/307)
+
+Make sure that you always select the right status code for your needs (SEO). 
+
+Click the Save button to create the redirect.
+
+[[images/light/admin-redirects-create.png]]
+
+Now if you enter the source URL into your browser Feather will redirect you to the given destination URL.
+
+[[images/light/page-preview.png]]
+
+In our case the http://localhost:8080/sample/ URL will redirect to the /example/ page.
+
+You can remove an existing redirect by clicking the delete button and confirming your intent.
 
 ## How to use system variables?
+
+## How to use filters in Feather CMS?
