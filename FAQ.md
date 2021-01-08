@@ -3,7 +3,7 @@
 First of all you have to set a [custom working directory](https://theswiftdev.com/custom-working-directory-in-xcode/) before you run your project, otherwise you won't be able to access some files.
 
 Feather CMS can load templates from two locations:
-- from the Swift package module bundle
+- from the [Swift package resources](https://developer.apple.com/documentation/swift_packages/bundling_resources_with_a_swift_package) bundle
 - from the Resources/Templates directory
 
 Templates are bundled within the modules by default, but the Resources folder will be automatically created and all the necessary templates will be copied under the Templates sub-directory when you run Feather the first time.
