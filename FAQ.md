@@ -9,10 +9,10 @@ Feather CMS can load templates from two locations:
 Templates are bundled within the modules by default, but the Resources folder will be automatically created and all the necessary templates will be copied under the Templates sub-directory when you run Feather the first time.
 
 
-## The .env (or .env.development) file is missing, what's going on?
+## Required environment variables are missing, what's going on?
 
-You might have forgotten to actually create the file in your [working directory](https://theswiftdev.com/custom-working-directory-in-xcode/). 
+You might have forgotten to actually create the [dotenv](https://docs.vapor.codes/4.0/environment/) file inside your project / [working directory](https://theswiftdev.com/custom-working-directory-in-xcode/). 
 
 To quickly create a .env.development file you can run the `make env` command inside your project folder.
 
-You have to define the `BASE_URL` and `BASE_PATH` variables for your environment.
+⚠️ You always have to setup the `BASE_URL` and `BASE_PATH` variables for your environment.
