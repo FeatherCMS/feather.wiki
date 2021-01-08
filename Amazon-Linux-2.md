@@ -1,6 +1,8 @@
+This is a work in progress guide about setting up a really basic environment for Feather CMS using an (AWS) Amazon Linux 2 instance.
+
 ## EPEL
 
-## add EPEL - https://fedoraproject.org/wiki/EPEL
+Add EPEL - https://fedoraproject.org/wiki/EPEL
 
 ```shell
 sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
