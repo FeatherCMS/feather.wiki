@@ -1,4 +1,8 @@
-This is a work in progress guide about setting up a really basic environment for Feather CMS using an (AWS) Amazon Linux 2 instance.
+⚠️ This is a work in progress guide about setting up a really basic environment for Feather CMS.
+
+These are the most necessary steps to host Feather using an (AWS) Amazon Linux 2 instance.
+
+🔒 Keep in mind that you might want to enable other security features or install monitoring tools.
 
 ## EPEL
 
