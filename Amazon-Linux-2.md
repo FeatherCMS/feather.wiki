@@ -1,0 +1,146 @@
+## EPEL
+
+## add EPEL - https://fedoraproject.org/wiki/EPEL
+
+```shell
+sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+sudo yum-config-manager --enable epel
+```
+
+## Set editor & custom PS (personal preference)
+
+```shell
+# nano .bashrc
+
+export EDITOR='/usr/bin/nano'
+export VISUAL='/usr/bin/nano'
+PS1='\u@\w: '
+```
+
+## SSH agent
+
+```
+# .bashrc
+if [ ! -S ~/.ssh/ssh_auth_sock ]; then
+   eval `ssh-agent`
+   ln -sf "$SSH_AUTH_SOCK" ~/.ssh/ssh_auth_sock
+fi
+export SSH_AUTH_SOCK=~/.ssh/ssh_auth_sock
+```
+
+## Add swapfile
+
+When physical RAM is not enough
+
+```shell
+
+# 128mb * 32 = 4gb
+sudo dd if=/dev/zero of=/swapfile bs=128M count=32
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile
+sudo swapon -s
+sudo nano /etc/fstab
+#add line
+/swapfile swap swap defaults 0 0
+
+# reboot
+free -hm
+```
+
+
+## Install nginx
+
+```shell
+sudo amazon-linux-extras list | grep nginx
+sudo amazon-linux-extras enable nginx1
+sudo amazon-linux-extras install -y nginx1 
+nginx -v
+
+# auto start nginx after boot
+chkconfig nginx on
+
+```
+
+## Configure nginx
+
+### Setup web directory 
+
+```shell
+# sudo mkdir -p /var/www/feathercms.com/
+# sudo nano /var/www/feathercms.com/index.html
+
+# contents:
+feathercms.com
+```
+
+### Setup domain configuration
+
+```
+# sudo nano /etc/nginx/conf.d/feathercms.com.conf
+
+# contents
+server {
+    listen	 80;
+    server_name  www.feathercms.com feathercms.com;
+    root /var/www/feathercms.com/;
+}
+```
+
+```shell
+sudo service restart nginx
+```
+
+## Install letsencrypt's certbot
+
+
+```shell
+
+
+# install certbot with nginx plugin
+sudo yum install certbot python-certbot-nginx
+
+# generate certificate 
+sudo certbot --nginx -d feathercms.com
+```
+
+### Auto renew certificates
+
+
+```shell
+# sudo crontab -e 
+
+0 12 * * * /usr/bin/certbot renew --quiet
+```
+
+
+## Install git 
+
+```shell
+sudo yum install git -y
+```
+
+## Install swiftenv
+
+```shell
+git clone https://github.com/kylef/swiftenv.git ~/.swiftenv
+echo 'export SWIFTENV_ROOT="$HOME/.swiftenv"' >> ~/.bash_profile
+echo 'export PATH="$SWIFTENV_ROOT/bin:$PATH"' >> ~/.bash_profile
+echo 'eval "$(swiftenv init -)"' >> ~/.bash_profile
+```
+
+## Install Swift
+
+https://swift.org/download/#releases
+
+```shell
+sudo yum install binutils gcc git glibc-static gzip libbsd libcurl libedit libicu libsqlite libstdc++-static libuuid libxml2 tar tzdata
+sudo yum install libsqlite3x.x86_64 libsqlite3x-devel.x86_64 
+
+swiftenv install https://swift.org/builds/swift-5.3.2-release/amazonlinux2/swift-5.3.2-RELEASE/swift-5.3.2-RELEASE-amazonlinux2.tar.gz
+
+swift --version
+```
+
+
+
