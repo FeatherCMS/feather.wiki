@@ -1,5 +1,3 @@
-# Feather CSS
-
 It is simple, lightweight and it contains all the basic components required to build a modern web page.
 
 Inspired by [Skeleton CSS](http://getskeleton.com)
