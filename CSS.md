@@ -1,8 +1,7 @@
 It is simple, lightweight and it contains all the basic components required to build a modern web page.
 
-Inspired by [Skeleton CSS](http://getskeleton.com)
-
-Compatible with [Normalize.css](https://necolas.github.io/normalize.css/)
+- Inspired by [Skeleton CSS](http://getskeleton.com)
+- Compatible with [Normalize.css](https://necolas.github.io/normalize.css/)
 
 
 ### Installation
