@@ -4,7 +4,7 @@ These are the most necessary steps to host Feather using an (AWS) Amazon Linux 2
 
 ## Environment
 
-```
+```shell
 sudo vi /etc/environment
 
 # contents
