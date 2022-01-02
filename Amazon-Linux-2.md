@@ -2,6 +2,16 @@
 
 These are the most necessary steps to host Feather using an (AWS) Amazon Linux 2 instance.
 
+## Environment
+
+```
+sudo vi /etc/environment
+
+# contents
+LANG=en_US.utf-8
+LC_ALL=en_US.utf-8
+```
+
 🔒 Keep in mind that you might want to enable other security features or install monitoring tools.
 
 ## EPEL
