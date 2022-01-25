@@ -26,10 +26,10 @@ sudo yum-config-manager --enable epel
 ## Set editor & custom PS (personal preference)
 
 ```shell
-# nano .bashrc
+# editor & PS1 .bashrc
 
-export EDITOR='/usr/bin/nano'
-export VISUAL='/usr/bin/nano'
+export EDITOR='/usr/bin/vi'
+export VISUAL='/usr/bin/vi'
 PS1='\u@\w: '
 ```
 
@@ -56,7 +56,7 @@ sudo chmod 600 /swapfile
 sudo mkswap /swapfile
 sudo swapon /swapfile
 sudo swapon -s
-sudo nano /etc/fstab
+sudo vi /etc/fstab
 #add line
 /swapfile swap swap defaults 0 0
 
@@ -84,7 +84,7 @@ chkconfig nginx on
 
 ```shell
 # sudo mkdir -p /var/www/feathercms.com/
-# sudo nano /var/www/feathercms.com/index.html
+# sudo vi /var/www/feathercms.com/index.html
 
 # contents:
 feathercms.com
@@ -93,7 +93,7 @@ feathercms.com
 ### Setup domain configuration
 
 ```
-# sudo nano /etc/nginx/conf.d/feathercms.com.conf
+# sudo vi /etc/nginx/conf.d/feathercms.com.conf
 
 # contents
 server {
