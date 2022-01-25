@@ -74,7 +74,7 @@ sudo amazon-linux-extras install -y nginx1
 nginx -v
 
 # auto start nginx after boot
-chkconfig nginx on
+sudo chkconfig nginx on
 
 ```
 
