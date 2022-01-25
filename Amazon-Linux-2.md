@@ -104,7 +104,7 @@ server {
 ```
 
 ```shell
-sudo service restart nginx
+sudo service nginx restart
 ```
 
 ## Install letsencrypt's certbot
