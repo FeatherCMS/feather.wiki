@@ -153,12 +153,12 @@ https://swift.org/download/#releases
 sudo yum install binutils gcc git glibc-static gzip libbsd libcurl libedit libicu libsqlite libstdc++-static libuuid libxml2 tar tzdata
 sudo yum install libsqlite3x.x86_64 libsqlite3x-devel.x86_64 
 
-swiftenv install https://swift.org/builds/swift-5.3.2-release/amazonlinux2/swift-5.3.2-RELEASE/swift-5.3.2-RELEASE-amazonlinux2.tar.gz
-
+swiftenv install --list
+swiftenv install 5.5.2
 swift --version
 ```
 
-# Systemctl
+## Systemctl
 
 ```
 # sudo vi /lib/systemd/system/todo.service
@@ -175,6 +175,7 @@ Restart=always
 [Install]
 WantedBy=multi-user.target
 
+# commands to run
 sudo chmod +x /lib/systemd/system/todo.service
 sudo systemctl daemon-reload
 sudo systemctl enable todo.service
