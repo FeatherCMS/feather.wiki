@@ -152,6 +152,7 @@ https://swift.org/download/#releases
 ```shell
 sudo yum install binutils gcc git glibc-static gzip libbsd libcurl libedit libicu libsqlite libstdc++-static libuuid libxml2 tar tzdata
 sudo yum install libsqlite3x.x86_64 libsqlite3x-devel.x86_64 
+sudo yum install -y zlib zlib-devel
 
 swiftenv install --list
 swiftenv install 5.5.2
