@@ -201,4 +201,21 @@ server {
 }
 ```
 
+## Build & deploy
 
+```
+swift package update
+swift build
+sudo systemctl stop todo
+
+rm Run
+rm -rf ./Resources
+rm -rf feather-core_FeatherCore.resources/
+
+cp -R .build/debug/feather-core_FeatherCore.resources/ ./
+cp .build/debug/Feather ./Run
+
+sudo systemctl start todo 
+sudo systemctl status todo
+
+```
