@@ -158,5 +158,46 @@ swiftenv install https://swift.org/builds/swift-5.3.2-release/amazonlinux2/swift
 swift --version
 ```
 
+# Systemctl
+
+```
+# sudo vi /lib/systemd/system/todo.service
+[Unit]
+Description=Todo server daemon
+
+[Service]
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/path/to/my/server/
+ExecStart=/path/to/my/run/script
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+
+sudo chmod +x /lib/systemd/system/todo.service
+sudo systemctl daemon-reload
+sudo systemctl enable todo.service
+sudo systemctl start todo
+sudo systemctl status todo
+```
+
+## Nginx proxy 
+
+```
+server {
+    listen 80;
+    server_name mytododomain.com;
+
+    location / {
+        proxy_pass              http://localhost:8080;
+        proxy_set_header        Host $host;
+        proxy_set_header        X-Real-IP $remote_addr;
+        proxy_set_header        X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header        X-Forwarded-Proto $scheme;
+        proxy_read_timeout      90;
+    }
+}
+```
 
 
