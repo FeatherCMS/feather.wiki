@@ -167,10 +167,10 @@ swift --version
 Description=Todo server daemon
 
 [Service]
-User=ubuntu
-Group=ubuntu
-WorkingDirectory=/path/to/my/server/
-ExecStart=/path/to/my/run/script
+User=ec2-user
+Group=ec2-user
+WorkingDirectory=/var/www/todoapp/
+ExecStart=/var/www/todoapp/Run --log notice
 Restart=always
 
 [Install]
