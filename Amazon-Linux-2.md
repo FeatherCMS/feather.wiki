@@ -177,6 +177,7 @@ Restart=always
 WantedBy=multi-user.target
 
 # commands to run
+sudo chown -R ec2-user:ec2-user /var/www/todoapp/
 sudo chmod +x /lib/systemd/system/todo.service
 sudo systemctl daemon-reload
 sudo systemctl enable todo.service
