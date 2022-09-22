@@ -2,6 +2,12 @@
 
 These are the most necessary steps to host Feather using an (AWS) Amazon Linux 2 instance.
 
+## OS
+
+```shell
+cat /etc/os-release
+```
+
 ## Environment
 
 ```shell
