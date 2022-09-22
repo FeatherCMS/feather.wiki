@@ -69,11 +69,11 @@ free -hm
 ## Install nginx
 
 ```shell
-sudo amazon-linux-extras list | grep nginx
-sudo amazon-linux-extras enable nginx1
 sudo yum install nginx
+# sudo amazon-linux-extras list | grep nginx
+# sudo amazon-linux-extras enable nginx1
 # sudo amazon-linux-extras install -y nginx1 
-nginx -v
+# nginx -v
 
 # auto start nginx after boot
 sudo chkconfig nginx on
