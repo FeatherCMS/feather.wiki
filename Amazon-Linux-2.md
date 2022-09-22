@@ -19,8 +19,9 @@ LC_ALL=en_US.utf-8
 Add EPEL - https://fedoraproject.org/wiki/EPEL
 
 ```shell
-sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
-sudo yum-config-manager --enable epel
+sudo amazon-linux-extras install epel -y
+# sudo yum install -y https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
+# sudo yum-config-manager --enable epel
 ```
 
 ## Set editor & custom PS (personal preference)
