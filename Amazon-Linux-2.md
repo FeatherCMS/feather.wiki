@@ -193,6 +193,8 @@ sudo systemctl start todo
 sudo systemctl status todo
 ```
 
+[env](https://www.flatcar.org/docs/latest/setup/systemd/environment-variables/)
+
 ## Nginx proxy 
 
 ```
